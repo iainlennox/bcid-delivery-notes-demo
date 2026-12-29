@@ -1,0 +1,17 @@
+{
+    "al.enableCodeActions": true,
+    "al.enableCodeAnalysis": true,
+    "al.codeAnalyzers": [
+        "${CodeCop}",
+        "${UICop}"
+    ],
+    "al.ruleSetPath": "",
+    "al.assemblyProbingPaths": [
+        ".alpackages"
+    ],
+    "al.packageCachePath": ".alpackages",
+    "editor.codeLens": true,
+    "editor.minimap.enabled": false,
+    "files.encoding": "utf8",
+    "files.trimTrailingWhitespace": true
+}
