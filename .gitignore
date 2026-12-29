@@ -1,0 +1,36 @@
+# Business Central specific
+*.app
+.alpackages/
+rad.json
+*.flf
+
+# Build output
+bin/
+obj/
+
+# Dependency packages
+*.runtime*.intunewin
+
+# User-specific files
+*.user
+
+# Application zip files
+*.zip
+
+# Log files
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Note: .vscode/launch.json and .vscode/settings.json are included
+# in the template. You can create .vscode/launch.local.json and
+# .vscode/settings.local.json for personal configurations.
+.vscode/*.local.json
